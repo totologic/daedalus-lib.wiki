@@ -58,7 +58,7 @@ example of path ; the purple dots show you the path coordinates:
 
 Literally, the coordinates stored in path have the form:
 
-[p0_x, p0_y, p1_x, p1_y, ..., pn_x, pn_y]
+_[p0_x, p0_y, p1_x, p1_y, ..., pn_x, pn_y]_
 
 Notice that:
 
