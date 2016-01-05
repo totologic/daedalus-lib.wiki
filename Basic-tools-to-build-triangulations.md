@@ -39,14 +39,16 @@ The most high-level class for constraint representation is DDLSObject. You shoul
 
 After DDLSObject instanciation, the first thing you should do is to register its edges coordinates:
 
-`var object:DDLSObject = new DDLSObject;`  
-`// define it as a square shape:`  
-`var shapeCoords:Vector.<Number> = new Vector.<Number>();`  
-`shapeCoords.push(-50, -50, 50, -50); // 1st edge coordinates`  
-`shapeCoords.push(50, -50, 50, 50); // 2nd edge coordinates`  
-`shapeCoords.push(50, 50, -50, 50); // 3rd edge coordinates`  
-`shapeCoords.push(-50, 50, -50, -50); // 4th edge coordinates`  
-`object.coordinates = shapeCoords;`  
+```actionscript
+var object:DDLSObject = new DDLSObject;
+// define it as a square shape:
+var shapeCoords:Vector.<Number> = new Vector.<Number>();
+shapeCoords.push(-50, -50, 50, -50); // 1st edge coordinates
+shapeCoords.push(50, -50, 50, 50); // 2nd edge coordinates
+shapeCoords.push(50, 50, -50, 50); // 3rd edge coordinates
+shapeCoords.push(-50, 50, -50, -50); // 4th edge coordinates`
+object.coordinates = shapeCoords;
+```
 
 An edge must always be registered by coordinates of its 2 endpoints as a quadruplet (x1, y1, x2, y2).
 
@@ -84,21 +86,23 @@ Any transformation can be applied to your DDLSObject before insertion. You could
 
 example:
 
-`var mesh:DDLSMesh = DDLSRectMeshFactory.buildRectangle(600, 400);`
+```actionscript
+var mesh:DDLSMesh = DDLSRectMeshFactory.buildRectangle(600, 400);
 
-`var shapeCoords:Vector.<Number> = new Vector.<Number>();`  
-`shapeCoords.push(-50, -50, 50, -50); // 1st segment coordinates`  
-`shapeCoords.push(50, -50, 50, 50); // 2nd segment coordinates`  
-`shapeCoords.push(50, 50, -50, 50); // 3rd segment coordinates`  
-`shapeCoords.push(-50, 50, -50, -50); // 4th segment coordinates`  
-`object.coordinates = shapeCoords;`
+var shapeCoords:Vector.<Number> = new Vector.<Number>();
+shapeCoords.push(-50, -50, 50, -50); // 1st segment coordinates
+shapeCoords.push(50, -50, 50, 50); // 2nd segment coordinates
+shapeCoords.push(50, 50, -50, 50); // 3rd segment coordinates
+shapeCoords.push(-50, 50, -50, -50); // 4th segment coordinates
+object.coordinates = shapeCoords;
 
-`// slightly rotate the object and move it on the center`  
-`object.rotation = Math.PI / 8;`  
-`object.x = 300;`  
-`object.y = 200;`
+// slightly rotate the object and move it on the center
+object.rotation = Math.PI / 8;
+object.x = 300;
+object.y = 200;
 
-`mesh.insertObject(object);`
+mesh.insertObject(object);
+```
 
 Result:
 
