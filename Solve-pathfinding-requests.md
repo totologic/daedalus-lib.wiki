@@ -41,9 +41,9 @@ As a result, the path container should now list the coordinates of the path as p
 
 `for (var i:int=0 ; i<path.length/2 ; i++)`  
 `{`  
-`   trace(i , "th point");`  
-`   trace("x:" , path[i*2]);`  
-`   trace("y:" , path[i*2+1] );`  
+`    trace(i , "th point");`  
+`    trace("x:" , path[i*2]);`  
+`    trace("y:" , path[i*2+1] );`  
 `}`
 
 example of path ; the purple dots show you the path coordinates:
