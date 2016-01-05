@@ -11,7 +11,7 @@ var view:DDLSSimpleView = new DDLSSimpleView();
 addChild(view.surface);
 
 view.drawMesh(mesh);
-```actionscript
+```
 
 A default viewport is created, you must add it to the display list to see the result. Then call the drawMesh() method every time you need to refresh the display of your triangulation.
 
