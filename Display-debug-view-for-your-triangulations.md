@@ -11,7 +11,7 @@ example:
 
 `view.drawMesh(mesh);`
 
-A default viewport is created for you, you must add it to the display list to see the result. Then call the drawMesh() method every time you need to refresh the display of your triangulation.
+A default viewport is created, you must add it to the display list to see the result. Then call the drawMesh() method every time you need to refresh the display of your triangulation.
 
 example of a simple view with a maze mesh:
 
