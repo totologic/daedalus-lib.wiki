@@ -13,3 +13,8 @@ For people having pathfinding in mind and being not expert on computational geom
 First, you must be able to build a triangulation that reflecting your level design. This is because the pathfinding methods in Daedalus Lib can only be requested on triangulations implemented in Daedalus Lib itself.
 
 It doesn't mean that Daedalus Lib must be your primary level data structure. You can for example update a Daedalus Lib triangulation from a tile based level structure or a physic engine instance. Daedalus Lib is designed to be complementary and it implements convenient methods allowing you to easily maintain a triangulation while your main game engine is running.
+
+References:
+- (1) [Efficient Triangulation-Based Pathfinding by Douglas Jon Demyen](https://dl.dropboxusercontent.com/u/84854464/totologic/thesis_demyen_2006.pdf)  
+- (2) [Fully Dynamic Constrained Delaunay Triangulations by Kallmann, Bieri and Thalmann](https://dl.dropboxusercontent.com/u/84854464/totologic/fully_dynamic_constrained_delaunay_triangulation.pdf)  
+- (3) [An improved incremental algorithm for constructing... by Marc Vigo Anglada](https://dl.dropboxusercontent.com/u/84854464/totologic/An%20Improved%20Incremental%20Algorithm%20for%20Constructing.pdf)
