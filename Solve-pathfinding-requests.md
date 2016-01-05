@@ -6,10 +6,12 @@ DDLSEntityAI is the class you must use in order to incarnate your moving object.
 
 To process a pathfinding, only few properties must be set on entities, as shown in the following example:
 
-`var entityAI: DDLSEntityAI = new DDLSEntityAI();`  
-`entityAI.radius = 10;`  
-`entityAI.x = 40;`  
-`entityAI.y = 50;`
+```actionscript
+var entityAI: DDLSEntityAI = new DDLSEntityAI();  
+entityAI.radius = 10; 
+entityAI.x = 40;
+entityAI.y = 50;
+```
 
 A DDLSEntityAI instance is always shaped as a circle, so it has a radius property. It will be used by the pathfinder to make sure your entity keep a minimum distance from the constraints when solving the path resolution. Maybe your real object (graphic or physic) is not shaped as a circle, so you must choose the most relevant size for your need. For example you could use a radius value that makes the circle shape bounding closely your object ; in consequence you are sure that no part of your object will hit a constraint when following the path.
 
@@ -25,11 +27,13 @@ Given a DDLSMesh instance populated with constraints and a DDLSEntityAI instance
 
 example:
 
-`var pathfinder: DDLSPathFinder = new DDLSPathFinder();`  
-`pathfinder.entity = entityAI;`  
-`pathfinder.mesh = mesh;`  
-`var path:Vector.<Number> = new Vector.<Number>();`  
-`pathfinder.findpath(530, 460, path);`
+```actionscript
+var pathfinder: DDLSPathFinder = new DDLSPathFinder();
+pathfinder.entity = entityAI;
+pathfinder.mesh = mesh;
+var path:Vector.<Number> = new Vector.<Number>();
+pathfinder.findpath(530, 460, path);
+```
 
 The first step is to reference your entity and your mesh to your pathfinder.
 
@@ -40,11 +44,11 @@ Then, run the findpath method, giving destination coordinates and the path conta
 As a result, the path container should now list the coordinates of the path as pairs of (x, y) values. In consequence, a way to trace the path would be:
 
 ```actionscript
-for (var i:int=0 ; i<path.length/2 ; i++)  
-{  
-    trace(i , "th point");  
-    trace("x:" , path[i*2]);  
-    trace("y:" , path[i*2+1] );  
+for (var i:int=0 ; i<path.length/2 ; i++)
+{
+    trace(i , "th point");
+    trace("x:" , path[i*2]);
+    trace("y:" , path[i*2+1] );
 }
 ```
 
@@ -68,28 +72,33 @@ Depending of the use you do in your application, you could need to iterate throu
 
 example:
 
+```actionscript
 `var pathSampler:DDLSLinearPathSampler = new DDLSLinearPathSampler();`  
 `pathSampler.samplingDistance = 5;`  
 `pathSampler.path = path;`  
 
-`while (pathSampler.hasNext)`  
-`{`  
-        `pathSampler.next();`  
-        `trace(pathSampler.x, pathSampler.y);`  
-`}`
+```actionscript
+while (pathSampler.hasNext)
+{
+    pathSampler.next();
+    trace(pathSampler.x, pathSampler.y);
+}
+```actionscript
 
 Additionally, you could reference your entity to the path sampler and have it automatically updated:
 
-`var pathSampler:DDLSLinearPathSampler = new DDLSLinearPathSampler();`
-`pathSampler.entity = entityAI;`  
-`pathSampler.samplingDistance = 5;`  
-`pathSampler.path = path;`
+```actionscript
+var pathSampler:DDLSLinearPathSampler = new DDLSLinearPathSampler();
+pathSampler.entity = entityAI;
+pathSampler.samplingDistance = 5;
+pathSampler.path = path;
 
-`while (pathSampler.hasNext)`  
-`{`  
-        `pathSampler.next();`  
-        `trace(entityAI.x, entityAI.y);`  
-`}`
+while (pathSampler.hasNext)
+{`  
+    pathSampler.next();
+    trace(entityAI.x, entityAI.y);
+}
+```
 
 example of sampled path ; the purple dots show you the sampling steps:
 
