@@ -39,11 +39,11 @@ Then, run the findpath method, giving destination coordinates and the path conta
 
 As a result, the path container should now list the coordinates of the path as pairs of (x, y) values. In consequence, a way to trace the path would be:
 
-```for (var i:int=0 ; i<path.length/2 ; i++)
-{
-    trace(i , "th point");
-    trace("x:" , path[i*2]);
-    trace("y:" , path[i*2+1] );
+```for (var i:int=0 ; i<path.length/2 ; i++)  
+{  
+    trace(i , "th point");  
+    trace("x:" , path[i*2]);  
+    trace("y:" , path[i*2+1] );  
 }```
 
 example of path ; the purple dots show you the path coordinates:
