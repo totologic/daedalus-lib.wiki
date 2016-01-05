@@ -6,11 +6,13 @@ Assuming you have instanciated some DDLSEntityAI objects and have solved some pa
 
 example:
 
-`var view:DDLSSimpleView = new DDLSSimpleView();`  
-`addChild(view.surface);`  
+```actionscript
+var view:DDLSSimpleView = new DDLSSimpleView();
+addChild(view.surface);
 
-`view.drawEntity(entityAI);`  
-`view.drawPath(path);`
+view.drawEntity(entityAI);
+view.drawPath(path);
+```
 
 Notice that you can use a single DDLSSimpleView instance to display at the same time your triangulation, entities and paths.
 
