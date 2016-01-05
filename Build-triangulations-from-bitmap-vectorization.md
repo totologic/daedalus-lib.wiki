@@ -8,32 +8,34 @@ You can use the following static to create new DDLSObject instances from images:
 
 example:
 
-`// build a rectangle mesh`  
-`var mesh:DDLSMesh = DDLSRectMeshFactory.buildRectangle(600, 400);`  
+```actionscript
+// build a rectangle mesh
+var mesh:DDLSMesh = DDLSRectMeshFactory.buildRectangle(600, 400);
 
-`// we draw a black circle on Shape`  
-`var shape:Shape = new Shape();`  
-`shape.graphics.beginFill(0x000000);`  
-`shape.graphics.drawCircle(50, 50, 48);`  
-`shape.graphics.endFill();`
+// we draw a black circle on Shape
+var shape:Shape = new Shape();
+shape.graphics.beginFill(0x000000);
+shape.graphics.drawCircle(50, 50, 48);
+shape.graphics.endFill();
 
-`// make a white BitmapData and then transfer the Shape on it`  
-`var bitmapData:BitmapData = new BitmapData(100, 100, false, 0xFFFFFF);`  
-`bitmapData.draw(shape);`
+// make a white BitmapData and then transfer the Shape on it
+var bitmapData:BitmapData = new BitmapData(100, 100, false, 0xFFFFFF);
+bitmapData.draw(shape);
 
-`// finally build the DDLSObject instance from the BitmapData`  
-`var object:DDLSObject = DDLSBitmapObjectFactory.buildFromBmpData(bitmapData);`
+// finally build the DDLSObject instance from the BitmapData
+var object:DDLSObject = DDLSBitmapObjectFactory.buildFromBmpData(bitmapData);
 
-`// insert, tranform and update opbject`  
-`mesh.insertObject(object);`  
-`object.x = 100;`  
-`object.y = 100;`  
-`mesh.updateObjects();`
+// insert, tranform and update opbject
+mesh.insertObject(object);
+object.x = 100;
+object.y = 100;
+mesh.updateObjects();
 
-`// display`  
-`var view:DDLSSimpleView = new DDLSSimpleView();`  
-`addChild(view.surface);`  
-`view.drawMesh(mesh);`
+// display
+var view:DDLSSimpleView = new DDLSSimpleView();
+addChild(view.surface);
+view.drawMesh(mesh);`
+```
 
 result:
 
