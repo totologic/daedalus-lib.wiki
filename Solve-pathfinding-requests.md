@@ -73,11 +73,10 @@ Depending of the use you do in your application, you could need to iterate throu
 example:
 
 ```actionscript
-`var pathSampler:DDLSLinearPathSampler = new DDLSLinearPathSampler();`  
-`pathSampler.samplingDistance = 5;`  
-`pathSampler.path = path;`  
+var pathSampler:DDLSLinearPathSampler = new DDLSLinearPathSampler();
+pathSampler.samplingDistance = 5;
+pathSampler.path = path;
 
-```actionscript
 while (pathSampler.hasNext)
 {
     pathSampler.next();
