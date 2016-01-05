@@ -18,30 +18,34 @@ Use the static:
 
 example:
 
-`// instanciate your bitmap`  
-`var bmp = new MyBmpClass();`  
+```actionscript
+// instanciate your bitmap
+var bmp = new MyBmpClass();
 
-`// you need to instanciate your containers:`  
-`var vertices:Vector.<Point> = new Vector.<Point>();`  
-`var triangles:Vector.<int> = new Vector.<int>();`  
+// you need to instanciate your containers:
+var vertices:Vector.<Point> = new Vector.<Point>();
+var triangles:Vector.<int> = new Vector.<int>();
 
-`// then extract`  
-`DDLSTools.extractMeshFromBitmap(bmp.bitmapData, vertices, triangles);`
+// then extract
+DDLSTools.extractMeshFromBitmap(bmp.bitmapData, vertices, triangles);
+```
 
 Then your containers will stores the whole mesh datas as result of the vectorization and triangulation of your bitmap.
 
 For example, you could use these datas to draw the mesh on screen:
 
-`var screenMesh:Sprite = new Sprite();`  
-`addChild(screenMesh);`  
-`screenMesh.graphics.lineStyle(1, 0xFF0000);`  
-`for (var i:int=0 ; i<triangles.length ; i+=3)`  
-`{`  
-        `screenMesh.graphics.moveTo(vertices[triangles[i]].x, vertices[triangles[i]].y);`  
-        `screenMesh.graphics.lineTo(vertices[triangles[i+1]].x, vertices[triangles[i+1]].y);`  
-        `screenMesh.graphics.lineTo(vertices[triangles[i+2]].x, vertices[triangles[i+2]].y);`  
-        `screenMesh.graphics.lineTo(vertices[triangles[i]].x, vertices[triangles[i]].y);`  
-`}`
+```actionscript
+var screenMesh:Sprite = new Sprite();
+addChild(screenMesh);
+screenMesh.graphics.lineStyle(1, 0xFF0000);
+for (var i:int=0 ; i<triangles.length ; i+=3)
+{`  
+    screenMesh.graphics.moveTo(vertices[triangles[i]].x, vertices[triangles[i]].y);
+    screenMesh.graphics.lineTo(vertices[triangles[i+1]].x, vertices[triangles[i+1]].y);
+    screenMesh.graphics.lineTo(vertices[triangles[i+2]].x, vertices[triangles[i+2]].y);
+    screenMesh.graphics.lineTo(vertices[triangles[i]].x, vertices[triangles[i]].y);
+}
+```
 
 From the following image:
 
