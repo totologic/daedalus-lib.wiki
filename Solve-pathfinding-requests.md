@@ -82,7 +82,7 @@ while (pathSampler.hasNext)
     pathSampler.next();
     trace(pathSampler.x, pathSampler.y);
 }
-```actionscript
+```
 
 Additionally, you could reference your entity to the path sampler and have it automatically updated:
 
