@@ -54,7 +54,7 @@ An edge must always be registered by coordinates of its 2 endpoints as a quadrup
 
 Literally, the coordinates vector must have the form:
 
-[e0_p1_x, e0_p1_y, e0_p2_x, e0_p2_y, e1_p1_x, e1_p1_y, e1_p2_x, e1_p2_y, ...]
+_[e0_p1_x, e0_p1_y, e0_p2_x, e0_p2_y, e1_p1_x, e1_p1_y, e1_p2_x, e1_p2_y, ...]_
 
 For convenience, you should consider that the registered coordinates are in object's local coordinates space.
 
